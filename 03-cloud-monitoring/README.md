@@ -1,6 +1,6 @@
 # Service Monitoring and Incident Lab
 
-Roadmap reference: Prometheus and Grafana, Advanced: https://roadmap.sh/projects/prometheus-and-grafana
+Roadmap reference: Prometheus and Grafana, Advanced: https://roadmap.sh/projects/monitoring
 
 ## What it does
 
@@ -32,3 +32,4 @@ The lab runs locally. It does not connect to AWS, page an on-call person, or est
 ## Extend it
 
 Add latency histograms, alert rules with meaningful thresholds, a dashboard provisioning file, resource limits, and a short post-incident template. Explain why counter rates are more useful than raw cumulative counters for traffic trends.
+
