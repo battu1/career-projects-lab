@@ -1,6 +1,6 @@
 # E-commerce QA Automation Lab
 
-Roadmap reference: Writing end-to-end test cases for an e-commerce app, Advanced: https://roadmap.sh/projects/e2e-testing
+Roadmap reference: Writing end-to-end test cases for an e-commerce app, Advanced: https://roadmap.sh/projects/e2e-test-ecommerce-app
 
 ## What it does
 
@@ -32,3 +32,4 @@ Be ready to explain why one case belongs at the UI layer and another at the API 
 ## Extend it
 
 Add quantity boundaries, empty-cart behavior, duplicate clicks, keyboard navigation, accessibility checks, data reset endpoints, and a database-backed cart. Add a reproducible defect and show which layer catches it.
+
