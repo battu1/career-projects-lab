@@ -1,10 +1,10 @@
 # Workout Tracker
 
-Roadmap reference: Workout Tracker, Intermediate: https://roadmap.sh/projects/workout-tracker
+Roadmap reference: Workout Tracker, Intermediate: https://roadmap.sh/projects/fitness-workout-tracker
 
 ## What it does
 
-A React interface lists workouts and submits new entries to an Express REST API. PostgreSQL stores the type, duration, and date. Docker Compose starts the database and API; the React development server runs separately.
+A focused learning slice of the Workout Tracker brief: a React interface lists workouts and submits new entries to an Express REST API. PostgreSQL stores the type, duration, and date. Docker Compose starts the database and API; the React development server runs separately. Authentication, workout plans, reports, and automated tests remain extension exercises.
 
 ## Request flow
 
@@ -23,3 +23,4 @@ Explain why database queries use parameters, why the API owns validation as well
 ## Extend it
 
 Add edit/delete actions, weekly summaries, input boundaries, pagination, user accounts, and a chart. Keep workout duration in a numeric unit and dates in a consistent format. Decide how a database migration should preserve existing records.
+
