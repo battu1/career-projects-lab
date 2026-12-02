@@ -1,0 +1,12 @@
+{
+  "name": "qa-ecommerce-lab",
+  "private": true,
+  "scripts": {
+    "start": "node app/server.js",
+    "test:e2e": "playwright test",
+    "test:api": "python -m pytest tests/api"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0"
+  }
+}

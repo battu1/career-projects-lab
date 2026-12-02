@@ -1,0 +1,7 @@
+{
+  "name": "monitoring-lab-service",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}

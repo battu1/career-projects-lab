@@ -1,0 +1,16 @@
+---
+- name: Configure a learning web server
+  hosts: web
+  become: true
+  vars:
+    public_ssh_key: ""
+    sample_site_title: "Linux Server Lab"
+  roles:
+    - role: base
+      tags: [base]
+    - role: nginx
+      tags: [nginx]
+    - role: app
+      tags: [app]
+    - role: ssh
+      tags: [ssh]

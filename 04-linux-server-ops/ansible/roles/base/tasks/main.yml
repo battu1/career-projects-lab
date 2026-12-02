@@ -1,0 +1,15 @@
+---
+- name: Install baseline support packages
+  ansible.builtin.apt:
+    name:
+      - curl
+      - fail2ban
+      - unzip
+    state: present
+    update_cache: true
+
+- name: Ensure fail2ban is enabled
+  ansible.builtin.service:
+    name: fail2ban
+    enabled: true
+    state: started

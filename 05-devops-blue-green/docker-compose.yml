@@ -1,0 +1,24 @@
+services:
+  blue:
+    build: .
+    environment:
+      COLOR: blue
+      RELEASE_NAME: stable
+    ports:
+      - "3001:3000"
+  green:
+    build: .
+    environment:
+      COLOR: green
+      RELEASE_NAME: candidate
+    ports:
+      - "3002:3000"
+  proxy:
+    image: nginx:1.27-alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+    depends_on:
+      - blue
+      - green

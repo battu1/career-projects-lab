@@ -1,0 +1,24 @@
+name: QA lab
+on:
+  push:
+  pull_request:
+jobs:
+  api-and-browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: npm install
+      - run: npx playwright install --with-deps chromium
+      - run: pip install -r requirements.txt
+      - run: npm run test:e2e
+      - name: Start sample store for API checks
+        run: node app/server.js &
+      - name: Wait for the sample store
+        run: for attempt in {1..15}; do curl --fail --silent http://127.0.0.1:4173/health && break || sleep 1; done
+      - run: npm run test:api

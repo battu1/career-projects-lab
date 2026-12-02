@@ -1,0 +1,7 @@
+{
+  "name": "allowlisted-caching-proxy",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}

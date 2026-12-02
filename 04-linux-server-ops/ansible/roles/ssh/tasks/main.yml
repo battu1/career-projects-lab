@@ -1,0 +1,7 @@
+---
+- name: Add the provided public SSH key when configured
+  ansible.builtin.authorized_key:
+    user: "{{ ansible_user }}"
+    key: "{{ public_ssh_key }}"
+    state: present
+  when: public_ssh_key | length > 0

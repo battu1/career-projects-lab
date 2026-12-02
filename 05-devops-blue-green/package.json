@@ -1,0 +1,7 @@
+{
+  "name": "blue-green-demo-service",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
