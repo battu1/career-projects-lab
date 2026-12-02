@@ -12,6 +12,8 @@ Client -> /proxy?url=... -> parse and validate destination -> confirm origin is 
 
 The allowlist is important: a proxy that fetches any user-provided URL can be abused to reach internal services. This demo only accepts HTTPS destinations whose origin is explicitly configured.
 
+This version uses environment configuration instead of the roadmap brief's CLI interface. It also restricts upstream origins for safety.
+
 ## Run it
 
 Use a current Node.js release. Set UPSTREAM_ALLOWLIST to one or more HTTPS origins separated by commas, then start the service. Request a URL whose origin matches the list. Repeat the request before the cache expires and inspect X-Cache.
@@ -25,3 +27,4 @@ Explain what makes a cache key, why a TTL bounds staleness, why errors are not c
 ## Extend it
 
 Add byte limits, cache eviction metrics, conditional requests, explicit cache-control handling, per-origin timeouts, and a distributed cache. Decide which response headers are safe to forward.
+
